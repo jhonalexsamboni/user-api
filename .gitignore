@@ -1,0 +1,45 @@
+HELP.md
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### Maven wrapper: se sube (mvnw, mvnw.cmd y .mvn) para construir en AWS ###
+
+### Secretos y locales ###
+.env
+.env.*
+!.env.example
+*.log
+
+### Sistema operativo ###
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
